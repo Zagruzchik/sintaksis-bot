@@ -1,0 +1,77 @@
+{
+  "goal": {
+    "target_kzt_month": 350000,
+    "current_mrr_kzt": 0,
+    "currency": "KZT"
+  },
+  "updated": "2026-12-14T21:31:40",
+  "infrastructure": [
+    {
+      "name": "Telegram бот @WebFactory_robot",
+      "status": "online (Railway 24/7)",
+      "url": "https://t.me/WebFactory_robot"
+    },
+    {
+      "name": "Лендинг Sintaksis",
+      "status": "live",
+      "url": "https://fantastic-fox-fa89a4.netlify.app"
+    },
+    {
+      "name": "GitHub репо Zagruzchik/sintaksis-bot",
+      "status": "public, автодеплой main",
+      "url": "https://github.com/Zagruzchik/sintaksis-bot"
+    },
+    {
+      "name": "Railway проект superb-connection",
+      "status": "active",
+      "url": "https://railway.com/project/6ae58653-2004-45f7-b1e4-99ab5eb0b00e"
+    },
+    {
+      "name": "Git credential.helper=manager, interactive=false",
+      "status": "настроен (без попапов)"
+    },
+    {
+      "name": "Зрение (pyautogui)",
+      "status": "установлено — скриншоты + клики"
+    }
+  ],
+  "pipeline": {
+    "leads_total": 20,
+    "outreach_sent": 0,
+    "replies": 0,
+    "demos": 0,
+    "paid": 0,
+    "pricing": {
+      "landing_page": 30000,
+      "booking_bot": 60000,
+      "bot_plus_landing": 80000
+    }
+  },
+  "log": [
+    {
+      "t": "2026-12-14",
+      "action": "Починил краш бота (/status без импорта Command), коммит 653c3a0"
+    },
+    {
+      "t": "2026-12-14",
+      "action": "Убил конфликт getUpdates: локальный процесс + дубль-сервис Railway; сессия передана боевому инстансу"
+    },
+    {
+      "t": "2026-12-14",
+      "action": "Настроил git без интерактива — попапы Credential Manager больше не появятся"
+    },
+    {
+      "t": "2026-12-14",
+      "action": "Установил pyautogui (зрение): скриншоты экрана 1920x1080, клики по кнопкам"
+    },
+    {
+      "t": "2026-12-14",
+      "action": "Создана панель управления + MEMORY.md (постоянная память агента)"
+    }
+  ],
+  "next_steps": [
+    "Отправить outreach первым 5 лидам из outreach_messages.md",
+    "Ответы бота обрабатываются автоматически (@WebFactory_robot)",
+    "Довести первые сделки до оплаты, цель — 4-6 клиентов в месяц"
+  ]
+}
