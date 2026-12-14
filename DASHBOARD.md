@@ -64,3 +64,10 @@ r = requests.post(URL, json={"query": mutation}, headers={"Authorization": f"Bea
 2. ✅ Фикс owner-notification + /status → деплой SUCCESS
 3. ⏳ Собрать 10 бизнес-контактов для outreach (поиск в сети)
 4. ⏳ Финализировать outreach_messages.md с новой ценой/демо-ботом
+
+## Итог автопилота (2026-12-14):
+- ✅ Бот v2 (/status, фикс owner-notify) задеплоен: fab01e09 SUCCESS
+- ✅ 9 бизнес-контактов собраны в outreach_messages.md + тактика 5/день
+- ✅ portfolio.md: актуальный лендинг URL, опечатки исправлены (8582b53)
+- ✅ Лендинг жив (200), контакты и цены на месте
+- ⏳ Ждёт юзера: отправка outreach в Instagram Direct (ручное действие — нужен его аккаунт IG)
