@@ -1,0 +1,7 @@
+INFO:aiogram.dispatcher:Start polling
+INFO:aiogram.dispatcher:Run polling for bot @WebFactory_robot id=9284264440 - 'WebFactory_robot'
+INFO:aiogram.event:Update id=876207013 is handled. Duration 519 ms by bot id=9284264440
+INFO:aiogram.event:Update id=876207016 is handled. Duration 549 ms by bot id=9284264440
+INFO:aiogram.event:Update id=876207014 is handled. Duration 564 ms by bot id=9284264440
+INFO:aiogram.event:Update id=876207015 is handled. Duration 596 ms by bot id=9284264440
+INFO:aiogram.event:Update id=876207012 is handled. Duration 807 ms by bot id=9284264440

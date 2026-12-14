@@ -146,7 +146,10 @@ async def message_to_owner(text: str):
 
 async def main():
     # Replace with your bot token from @BotFather
-    BOT_TOKEN = "9284264440:AAEpm9x2FJ50o1IiEDQj9uv7acrm0P-6v7A"
+    import os
+    BOT_TOKEN = os.environ.get("BOT_TOKEN", "")
+    if not BOT_TOKEN:
+        raise SystemExit("BOT_TOKEN environment variable is required")
     bot = Bot(token=BOT_TOKEN)
     logging.basicConfig(level=logging.INFO)
     await dp.start_polling(bot)
