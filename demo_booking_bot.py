@@ -41,6 +41,10 @@ def main_menu():
     buttons.append([InlineKeyboardButton(text="📋 Все услуги и цены", callback_data="show_all")])
     return InlineKeyboardMarkup(inline_keyboard=buttons)
 
+@dp.message(Command("status"))
+async def status_cmd(message: Message):
+    await message.answer("✅ Bot is running. Demo of \"синтаксис_\" booking bot.")
+
 @dp.message(CommandStart())
 async def start(message: Message, state: FSMContext):
     await state.clear()
@@ -140,9 +144,10 @@ OWNER_CHAT_ID = None  # Set your Telegram chat ID here
 
 async def message_to_owner(text: str):
     if OWNER_CHAT_ID:
-        from aiogram import Bot
-        # bot instance passed via dispatcher
-        pass
+        try:
+            await dp.bot.send_message(OWNER_CHAT_ID, text)
+        except Exception as e:
+            logging.warning("owner notify failed: %s", e)
 
 async def main():
     # Replace with your bot token from @BotFather
